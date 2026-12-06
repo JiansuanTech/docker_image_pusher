@@ -11,10 +11,10 @@
 # lmsysorg/sgl-model-gateway
 # docker.litellm.ai/berriai/litellm
 
-# ghcr.io/ggml-org/llama.cpp:server-cuda
+ghcr.io/ggml-org/llama.cpp:server-cuda
 # --platform=linux/arm64  ghcr.io/ggml-org/llama.cpp:server
 
-#osmanturan/strata
+# osmanturan/strata
 
 # nousresearch/hermes-agent
 # --platform=linux/arm64 nousresearch/hermes-agent
@@ -53,6 +53,6 @@
 
 # ghcr.io/docker-mailserver/docker-mailserver
 
-pytorch/pytorch:2.15.0-cuda13.2-cudnn9-devel
+# pytorch/pytorch:2.15.0-cuda13.2-cudnn9-devel
 
 # sonatype/nexus3
