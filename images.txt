@@ -1,6 +1,7 @@
 # openresty/openresty:alpine
 
-vllm/vllm-openai
+# vllm/vllm-openai
+ghcr.io/niko1221/strata:latest-cuda13
 
 # grafana/grafana
 # prom/prometheus
@@ -13,8 +14,6 @@ vllm/vllm-openai
 
 # ghcr.io/ggml-org/llama.cpp:server-cuda
 # --platform=linux/arm64  ghcr.io/ggml-org/llama.cpp:server
-
-# osmanturan/strata
 
 # nousresearch/hermes-agent
 # --platform=linux/arm64 nousresearch/hermes-agent
