@@ -1,7 +1,8 @@
 # openresty/openresty:alpine
 
 # vllm/vllm-openai
-ghcr.io/niko1221/strata:latest-cuda13
+# ghcr.io/niko1221/strata:latest-cuda13
+ghcr.io/weicj/vllm-2080ti-definitive
 
 # grafana/grafana
 # prom/prometheus
